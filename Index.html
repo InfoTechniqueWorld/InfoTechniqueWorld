@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InfoTechniqueWorld | Explore, Learn, Discover</title>
+<meta name="description" content="Explore education, knowledge, technology and useful websites in one digital world.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fc;color:#17233b}
+header{background:#101d38;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px;font-weight:bold;color:#69b5ff}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{background:linear-gradient(135deg,#102347,#1765a8);color:white;text-align:center;padding:65px 18px}
+.hero h1{font-size:36px;margin:0 0 12px}
+.hero p{color:#dceaff}
+.search{max-width:620px;margin:28px auto 0;display:flex;background:white;border-radius:12px;padding:7px}
+.search input{flex:1;min-width:0;border:0;outline:0;padding:13px;font-size:16px}
+.search button{border:0;background:#1675d1;color:white;padding:12px 20px;border-radius:8px;font-weight:bold}
+section{padding:42px 6%}
+.heading{text-align:center;margin-bottom:28px}
+.heading h2{font-size:27px;margin-bottom:8px}
+.heading p{color:#66748b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;padding:23px;border-radius:15px;box-shadow:0 4px 18px #17233b0d;text-decoration:none;color:#17233b;border:1px solid #e7edf5;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 8px 22px #17233b18}
+.emoji{font-size:32px}
+.card h3{margin:12px 0 8px}
+.card p{color:#65738a;font-size:14px;line-height:1.6}
+.founder{background:#e7f1ff;text-align:center;padding:38px 15px}
+.avatar{width:105px;height:105px;border-radius:50%;background:#1765a8;color:white;display:grid;place-items:center;font-size:30px;font-weight:bold;margin:auto}
+.founder h2{margin-bottom:5px}
+.founder p{color:#52627a}
+footer{background:#101d38;color:#dceaff;text-align:center;padding:28px 15px;font-size:14px}
+footer a{color:#8dcaff}
+@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center}nav{text-align:center}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">InfoTechniqueWorld</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#education">Education</a>
+    <a href="#knowledge">Knowledge</a>
+    <a href="#founder">Founder</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Explore. Learn. Discover.</h1>
+  <p>Your Gateway to the Digital World</p>
+  <form class="search" id="searchForm">
+    <input id="searchInput" type="search" placeholder="Search anything..." required>
+    <button type="submit">Search</button>
+  </form>
+  <p>Discover knowledge, education and useful websites.</p>
+</div>
+
+<section id="education">
+  <div class="heading">
+    <h2>📚 Education World</h2>
+    <p>Learn, practice and grow every day.</p>
+  </div>
+  <div class="grid">
+    <a class="card" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">
+      <div class="emoji">📘</div>
+      <h3>Class 9 & 10</h3>
+      <p>Explore NCERT textbooks and study resources.</p>
+    </a>
+    <a class="card" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">
+      <div class="emoji">🎓</div>
+      <h3>Class 11 & 12</h3>
+      <p>Find textbooks and learning materials.</p>
+    </a>
+    <a class="card" href="https://swayam.gov.in/" target="_blank" rel="noopener">
+      <div class="emoji">🌐</div>
+      <h3>Online Courses</h3>
+      <p>Discover courses from the SWAYAM platform.</p>
+    </a>
+  </div>
+</section>
+
+<section id="knowledge">
+  <div class="heading">
+    <h2>🌍 Explore the World</h2>
+    <p>Discover useful information and digital resources.</p>
+  </div>
+  <div class="grid">
+    <a class="card" href="https://www.wikipedia.org/" target="_blank" rel="noopener">
+      <div class="emoji">💡</div>
+      <h3>Knowledge</h3>
+      <p>Explore information about different subjects.</p>
+    </a>
+    <a class="card" href="https://www.google.com/" target="_blank" rel="noopener">
+      <div class="emoji">🔎</div>
+      <h3>Explore Websites</h3>
+      <p>Discover websites from across the internet.</p>
+    </a>
+    <a class="card" href="https://www.nasa.gov/" target="_blank" rel="noopener">
+      <div class="emoji">🚀</div>
+      <h3>Technology & Science</h3>
+      <p>Explore science, technology and discoveries.</p>
+    </a>
+  </div>
+</section>
+
+<section class="founder" id="founder">
+  <div class="avatar">ITW</div>
+  <h2>Founder & Creator</h2>
+  <p>Founder of InfoTechniqueWorld</p>
+  <p>Official Founder Profile</p>
+</section>
+
+<footer>
+  <h3>InfoTechniqueWorld</h3>
+  <p>One World. Unlimited Possibilities.</p>
+  <p>© 2026 InfoTechniqueWorld. All rights reserved.</p>
+  <p>Contact: Add your official contact email later.</p>
+</footer>
+
+<script>
+document.getElementById("searchForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  const q=document.getElementById("searchInput").value.trim();
+  if(q){
+    window.open("https://www.google.com/search?q="+encodeURIComponent(q),"_blank");
+  }
+});
+</script>
+
+</body>
+</html>
