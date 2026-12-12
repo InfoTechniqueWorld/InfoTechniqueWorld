@@ -124,15 +124,61 @@ footer a{color:#8dcaff}
   <p>Contact: Add your official contact email later.</p>
 </footer>
 
+
 <script>
-document.getElementById("searchForm").addEventListener("submit",function(e){
+const form = document.getElementById("searchForm");
+const input = document.getElementById("searchInput");
+
+const results = document.createElement("div");
+results.style.margin = "20px auto";
+results.style.maxWidth = "620px";
+results.style.textAlign = "left";
+form.insertAdjacentElement("afterend", results);
+
+form.addEventListener("submit", function(e) {
   e.preventDefault();
-  const q=document.getElementById("searchInput").value.trim();
-  if(q){
-    window.open("https://www.google.com/search?q="+encodeURIComponent(q),"_blank");
+
+  const query = input.value.trim().toLowerCase();
+  results.innerHTML = "";
+
+  if (!query) {
+    results.textContent = "Please enter something to search.";
+    return;
   }
+
+  const cards = Array.from(document.querySelectorAll(".card"));
+
+  const matches = cards.filter(card =>
+    card.innerText.toLowerCase().includes(query)
+  );
+
+  if (matches.length === 0) {
+    results.textContent = "No results found. Try another keyword.";
+    return;
+  }
+
+  const heading = document.createElement("h3");
+  heading.textContent = "Search Results (" + matches.length + ")";
+  results.appendChild(heading);
+
+  matches.forEach(card => {
+    const link = document.createElement("a");
+    link.href = card.href;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent =
+      card.querySelector("h3")?.innerText || "Open Result";
+
+    link.style.display = "block";
+    link.style.padding = "12px";
+    link.style.margin = "8px 0";
+    link.style.background = "white";
+    link.style.borderRadius = "8px";
+    link.style.color = "#1765d1";
+
+    results.appendChild(link);
+  });
 });
 </script>
-
 </body>
 </html>
