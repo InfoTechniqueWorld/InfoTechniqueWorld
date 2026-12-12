@@ -4,149 +4,484 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>InfoTechniqueWorld | Explore, Learn, Discover</title>
-<meta name="description" content="Explore education, knowledge, technology and useful websites in one digital world.">
+
+<title>InfoTechniqueWorld | Digital Knowledge Platform</title>
+<meta name="description" content="InfoTechniqueWorld - Explore education, knowledge, technology, AI and useful digital tools in one place.">
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f7fc;color:#17233b}
-header{background:#101d38;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
-.logo{font-size:23px;font-weight:bold;color:#69b5ff}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{background:linear-gradient(135deg,#102347,#1765a8);color:white;text-align:center;padding:65px 18px}
-.hero h1{font-size:36px;margin:0 0 12px}
-.hero p{color:#dceaff}
-.search{max-width:620px;margin:28px auto 0;display:flex;background:white;border-radius:12px;padding:7px}
-.search input{flex:1;min-width:0;border:0;outline:0;padding:13px;font-size:16px}
-.search button{border:0;background:#1675d1;color:white;padding:12px 20px;border-radius:8px;font-weight:bold}
-section{padding:42px 6%}
-.heading{text-align:center;margin-bottom:28px}
-.heading h2{font-size:27px;margin-bottom:8px}
-.heading p{color:#66748b}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{background:white;padding:23px;border-radius:15px;box-shadow:0 4px 18px #17233b0d;text-decoration:none;color:#17233b;border:1px solid #e7edf5;transition:.2s}
-.card:hover{transform:translateY(-4px);box-shadow:0 8px 22px #17233b18}
-.emoji{font-size:32px}
-.card h3{margin:12px 0 8px}
-.card p{color:#65738a;font-size:14px;line-height:1.6}
-.founder{background:#e7f1ff;text-align:center;padding:38px 15px}
-.avatar{width:105px;height:105px;border-radius:50%;background:#1765a8;color:white;display:grid;place-items:center;font-size:30px;font-weight:bold;margin:auto}
-.founder h2{margin-bottom:5px}
-.founder p{color:#52627a}
-footer{background:#101d38;color:#dceaff;text-align:center;padding:28px 15px;font-size:14px}
-footer a{color:#8dcaff}
-@media(max-width:600px){.hero h1{font-size:29px}header{justify-content:center}nav{text-align:center}}
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+  color: #17233b;
+}
+
+header {
+  background: #101d38;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #69b5ff;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #69b5ff;
+}
+
+.hero {
+  background: linear-gradient(135deg,#102347,#1765a8);
+  color: white;
+  text-align: center;
+  padding: 65px 18px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin: 0 0 12px;
+}
+
+.hero p {
+  color: #dceaff;
+  line-height: 1.6;
+}
+
+.search {
+  max-width: 620px;
+  margin: 28px auto;
+  display: flex;
+  background: white;
+  border-radius: 12px;
+  padding: 7px;
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  padding: 13px;
+  font-size: 16px;
+}
+
+.search button {
+  border: 0;
+  background: #1675d1;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#searchResults {
+  max-width: 620px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+.result-item {
+  display: block;
+  background: white;
+  color: #1765a8;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.result-item p {
+  color: #65738a;
+  font-size: 14px;
+}
+
+section {
+  padding: 45px 6%;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.heading h2 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.heading p {
+  color: #66748b;
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  padding: 23px;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px #17233b0d;
+  text-decoration: none;
+  color: #17233b;
+  border: 1px solid #e7edf5;
+  transition: .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px #17233b18;
+}
+
+.emoji {
+  font-size: 32px;
+}
+
+.card h3 {
+  margin: 12px 0 8px;
+}
+
+.card p {
+  color: #65738a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.tool-box {
+  max-width: 450px;
+  margin: auto;
+  background: white;
+  padding: 22px;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px #17233b0d;
+}
+
+.tool-box input {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border: 1px solid #dce3ed;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.tool-box button {
+  padding: 12px 18px;
+  background: #1765a8;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+#calcResult {
+  font-weight: bold;
+  margin-top: 15px;
+  color: #1765a8;
+}
+
+.founder {
+  background: #e7f1ff;
+  text-align: center;
+  padding: 45px 15px;
+}
+
+.founder-photo {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px;
+  border: 4px solid white;
+  box-shadow: 0 4px 15px #17233b22;
+}
+
+.founder h2 {
+  margin-bottom: 5px;
+}
+
+.founder h3 {
+  color: #1765a8;
+  margin: 8px 0;
+}
+
+.founder p {
+  color: #52627a;
+}
+
+footer {
+  background: #101d38;
+  color: #dceaff;
+  text-align: center;
+  padding: 28px 15px;
+  font-size: 14px;
+}
+
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .search button {
+    padding: 12px;
+  }
+}
 </style>
 </head>
+
 <body>
 
 <header>
   <div class="logo">InfoTechniqueWorld</div>
+
   <nav>
     <a href="#home">Home</a>
     <a href="#education">Education</a>
     <a href="#knowledge">Knowledge</a>
+    <a href="#technology">Technology & AI</a>
+    <a href="#tools">Online Tools</a>
     <a href="#founder">Founder</a>
   </nav>
 </header>
 
 <div class="hero" id="home">
+
   <h1>Explore. Learn. Discover.</h1>
-  <p>Your Gateway to the Digital World</p>
+
+  <p>
+    Your Digital World of Education,
+    Knowledge and Technology.
+  </p>
+
   <form class="search" id="searchForm">
-    <input id="searchInput" type="search" placeholder="Search anything..." required>
+    <input
+      id="searchInput"
+      type="search"
+      placeholder="Search anything on InfoTechniqueWorld..."
+      required
+    >
     <button type="submit">Search</button>
   </form>
-  <p>Discover knowledge, education and useful websites.</p>
+
+  <div id="searchResults"></div>
+
+  <p>One World. Unlimited Possibilities.</p>
+
 </div>
 
 <section id="education">
+
   <div class="heading">
-    <h2>📚 Education World</h2>
+    <h2>📚 Education Portal</h2>
     <p>Learn, practice and grow every day.</p>
   </div>
+
   <div class="grid">
-    <a class="card" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">
+
+    <a class="card" id="class9" href="#education">
       <div class="emoji">📘</div>
       <h3>Class 9 & 10</h3>
-      <p>Explore NCERT textbooks and study resources.</p>
+      <p>Study materials, notes and learning resources.</p>
     </a>
-    <a class="card" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">
+
+    <a class="card" id="class11" href="#education">
       <div class="emoji">🎓</div>
       <h3>Class 11 & 12</h3>
-      <p>Find textbooks and learning materials.</p>
+      <p>Learning resources for higher classes.</p>
     </a>
-    <a class="card" href="https://swayam.gov.in/" target="_blank" rel="noopener">
-      <div class="emoji">🌐</div>
-      <h3>Online Courses</h3>
-      <p>Discover courses from the SWAYAM platform.</p>
+
+    <a class="card" id="college" href="#education">
+      <div class="emoji">📖</div>
+      <h3>College Education</h3>
+      <p>Explore college subjects and study resources.</p>
     </a>
+
   </div>
 </section>
 
 <section id="knowledge">
+
   <div class="heading">
-    <h2>🌍 Explore the World</h2>
-    <p>Discover useful information and digital resources.</p>
+    <h2>🌍 Knowledge Center</h2>
+    <p>Discover the world through knowledge.</p>
   </div>
+
   <div class="grid">
-    <a class="card" href="https://www.wikipedia.org/" target="_blank" rel="noopener">
+
+    <a class="card" id="science" href="#knowledge">
+      <div class="emoji">🔬</div>
+      <h3>Science</h3>
+      <p>Understand science and the world around us.</p>
+    </a>
+
+    <a class="card" id="history" href="#knowledge">
+      <div class="emoji">🏛️</div>
+      <h3>History</h3>
+      <p>Explore historical events and civilizations.</p>
+    </a>
+
+    <a class="card" id="facts" href="#knowledge">
       <div class="emoji">💡</div>
-      <h3>Knowledge</h3>
-      <p>Explore information about different subjects.</p>
+      <h3>General Knowledge</h3>
+      <p>Learn interesting facts and useful information.</p>
     </a>
-    <a class="card" href="https://www.google.com/" target="_blank" rel="noopener">
-      <div class="emoji">🔎</div>
-      <h3>Explore Websites</h3>
-      <p>Discover websites from across the internet.</p>
+
+  </div>
+</section>
+
+<section id="technology">
+
+  <div class="heading">
+    <h2>💻 Technology & AI</h2>
+    <p>Explore the digital future.</p>
+  </div>
+
+  <div class="grid">
+
+    <a class="card" id="ai" href="#technology">
+      <div class="emoji">🤖</div>
+      <h3>Artificial Intelligence</h3>
+      <p>Learn about AI and its applications.</p>
     </a>
-    <a class="card" href="https://www.nasa.gov/" target="_blank" rel="noopener">
-      <div class="emoji">🚀</div>
-      <h3>Technology & Science</h3>
-      <p>Explore science, technology and discoveries.</p>
+
+    <a class="card" id="computer" href="#technology">
+      <div class="emoji">🖥️</div>
+      <h3>Computer Technology</h3>
+      <p>Discover computers, software and digital skills.</p>
     </a>
+
+    <a class="card" id="mobile" href="#technology">
+      <div class="emoji">📱</div>
+      <h3>Mobile Technology</h3>
+      <p>Explore mobile technology and useful features.</p>
+    </a>
+
+  </div>
+</section>
+
+<section id="tools">
+
+  <div class="heading">
+    <h2>🛠️ Online Tools</h2>
+    <p>Useful digital tools in one place.</p>
+  </div>
+
+  <div class="tool-box">
+
+    <h3>Basic Calculator</h3>
+
+    <input
+      type="number"
+      id="number1"
+      placeholder="Enter first number"
+    >
+
+    <input
+      type="number"
+      id="number2"
+      placeholder="Enter second number"
+    >
+
+    <button onclick="calculate('+')">Addition (+)</button>
+    <button onclick="calculate('-')">Subtraction (-)</button>
+    <button onclick="calculate('*')">Multiplication (×)</button>
+    <button onclick="calculate('/')">Division (÷)</button>
+
+    <div id="calcResult"></div>
+
   </div>
 </section>
 
 <section class="founder" id="founder">
 
-<img src="ayush.jpg" alt="Ayush Kumar" style="width:105px;height:105px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 15px;">
-  
+  <img
+    src="ayush.jpg"
+    alt="Ayush Kumar"
+    class="founder-photo"
+  >
+
   <h2>Founder & Creator</h2>
   <h3>Ayush Kumar</h3>
   <p>Founder of InfoTechniqueWorld</p>
+  <p>Building a Digital World of Knowledge, Education & Technology.</p>
   <p>Official Founder Profile</p>
+
 </section>
 
 <footer>
+
   <h3>InfoTechniqueWorld</h3>
+
   <p>One World. Unlimited Possibilities.</p>
+
   <p>© 2026 InfoTechniqueWorld. All rights reserved.</p>
-  <p>Contact: Add your official contact email later.</p>
+
+  <p>Contact: Official contact details coming soon.</p>
+
 </footer>
 
-
 <script>
+
+// SMART SEARCH
+
 const form = document.getElementById("searchForm");
 const input = document.getElementById("searchInput");
+const results = document.getElementById("searchResults");
 
-const results = document.createElement("div");
-results.style.margin = "20px auto";
-results.style.maxWidth = "620px";
-results.style.textAlign = "left";
-form.insertAdjacentElement("afterend", results);
+form.addEventListener("submit", function(event) {
 
-form.addEventListener("submit", function(e) {
-  e.preventDefault();
+  event.preventDefault();
 
   const query = input.value.trim().toLowerCase();
+
   results.innerHTML = "";
 
   if (!query) {
-    results.textContent = "Please enter something to search.";
+    results.textContent = "Please enter a search keyword.";
     return;
   }
 
-  const cards = Array.from(document.querySelectorAll(".card"));
+  const cards = Array.from(
+    document.querySelectorAll(".card")
+  );
 
   const matches = cards.filter(card =>
     card.innerText.toLowerCase().includes(query)
@@ -158,27 +493,69 @@ form.addEventListener("submit", function(e) {
   }
 
   const heading = document.createElement("h3");
-  heading.textContent = "Search Results (" + matches.length + ")";
+  heading.textContent = "Search Results: " + matches.length;
   results.appendChild(heading);
 
   matches.forEach(card => {
-    const link = document.createElement("a");
-    link.href = card.href;
-    link.target = "_blank";
-    link.rel = "noopener";
-    link.textContent =
-      card.querySelector("h3")?.innerText || "Open Result";
 
-    link.style.display = "block";
-    link.style.padding = "12px";
-    link.style.margin = "8px 0";
-    link.style.background = "white";
-    link.style.borderRadius = "8px";
-    link.style.color = "#1765d1";
+    const link = document.createElement("a");
+
+    link.className = "result-item";
+    link.href = "#" + card.id;
+
+    const title = document.createElement("strong");
+    title.textContent =
+      card.querySelector("h3").innerText;
+
+    const description = document.createElement("p");
+    description.textContent =
+      card.querySelector("p").innerText;
+
+    link.appendChild(title);
+    link.appendChild(description);
 
     results.appendChild(link);
+
   });
+
 });
+
+// BASIC CALCULATOR
+
+function calculate(operation) {
+
+  const a = Number(document.getElementById("number1").value);
+  const b = Number(document.getElementById("number2").value);
+
+  const output = document.getElementById("calcResult");
+
+  if (
+    document.getElementById("number1").value === "" ||
+    document.getElementById("number2").value === ""
+  ) {
+    output.textContent = "Please enter both numbers.";
+    return;
+  }
+
+  let answer;
+
+  if (operation === "+") answer = a + b;
+  if (operation === "-") answer = a - b;
+  if (operation === "*") answer = a * b;
+
+  if (operation === "/") {
+    if (b === 0) {
+      output.textContent = "Cannot divide by zero.";
+      return;
+    }
+    answer = a / b;
+  }
+
+  output.textContent = "Answer: " + answer;
+
+}
+
 </script>
+
 </body>
 </html>
